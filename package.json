@@ -1,0 +1,16 @@
+{
+  "name": "budget-pc-builds",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Budget PC Builds - a static content site about cheap PCs and upgrading old computers.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node dev.mjs",
+    "start": "node serve.mjs",
+    "check": "node check.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

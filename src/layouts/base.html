@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <link rel="canonical" href="{{CANONICAL}}">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="{{OG_TYPE}}">
+  <meta property="og:site_name" content="{{SITE_NAME}}">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:url" content="{{CANONICAL}}">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+
+  <!-- Inline SVG favicon. No extra file, no external request. -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c2410c'/%3E%3Ctext x='16' y='23' font-family='system-ui,sans-serif' font-size='18' font-weight='700' text-anchor='middle' fill='%23fff'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body class="{{BODY_CLASS}}">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="logo" href="/" aria-label="{{SITE_NAME}} home">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__text">Budget<span class="logo__pc">PC</span>Builds</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/"{{HOME_CURRENT}}>Home</a>
+        <a href="/about/"{{ABOUT_CURRENT}}>About</a>
+        <a href="/contact/"{{CONTACT_CURRENT}}>Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+{{CONTENT}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__brand">
+        <p class="site-footer__name">{{SITE_NAME}}</p>
+        <p class="site-footer__line">{{SITE_TAGLINE}}. Prices are rough ranges, not live quotes.</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+        <a href="/contact/">Contact</a>
+        <a href="/privacy/">Privacy</a>
+      </nav>
+    </div>
+    <div class="wrap site-footer__legal">
+      <p>&copy; {{YEAR}} {{SITE_NAME}}. Written by hand. No tracking, no cookies.</p>
+    </div>
+  </footer>
+</body>
+</html>

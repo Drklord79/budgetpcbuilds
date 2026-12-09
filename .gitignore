@@ -1,0 +1,18 @@
+# Build output from `npm run build`. Do not edit by hand.
+dist/
+
+# Node
+node_modules/
+
+# Local screenshots used for design checks
+shots/
+
+# Local environment files
+.env
+.env.local
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
