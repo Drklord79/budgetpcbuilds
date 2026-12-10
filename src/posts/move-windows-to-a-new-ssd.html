@@ -1,0 +1,111 @@
+---
+title: How to move Windows to a new SSD without losing your files
+summary: Two safe ways to get your old computer onto a fast new drive, the free tools for each, the checks to do first, and the mistakes that cost people their photos.
+date: 2026-12-10
+category: How-to
+---
+
+<p>A solid state drive is the cheapest big change you can make to an old computer. Boot times drop to well under a minute, and programs open when you click them.</p>
+
+<p>The part nobody explains is what happens after you plug the drive in. Your copy of Windows and all your files are still on the old drive. This guide covers the two ways to fix that, what each one needs, and the order of steps that keeps your data safe. Prices are rough US ranges, not live quotes.</p>
+
+<!-- PHOTO PLACEHOLDER
+     Real photograph needed: a 2.5-inch SATA SSD next to a USB-to-SATA adapter cable on a
+     desk, with a laptop opened beside them.
+     Save as: /assets/img/ssd-usb-adapter.jpg (about 1600px wide, under 200 KB)
+     Alt text: "A 2.5-inch solid state drive beside a USB-to-SATA adapter cable on a wooden desk."
+     Replace the figure below with that image.
+-->
+<figure class="photo-placeholder">
+  <div class="photo-placeholder__frame" role="img" aria-label="Photo placeholder: a 2.5-inch solid state drive beside a USB-to-SATA adapter cable on a desk.">Photo placeholder<br>A new SSD beside a USB-to-SATA adapter.</div>
+  <figcaption><strong>Photo to add:</strong> a new SSD and a USB-to-SATA adapter, the two things most people need for this job.</figcaption>
+</figure>
+
+<h2>Pick one of two routes</h2>
+<p>There are only two sensible ways to move to a new drive.</p>
+<ul>
+  <li><strong>Clone.</strong> You copy the old drive onto the new one, byte for byte. Everything stays where it is: programs, settings, browser bookmarks, saved games. The computer boots from the new drive and looks the same as before.</li>
+  <li><strong>Clean install.</strong> You install Windows fresh on the new drive and copy your personal files back afterward. Slower to set up, but you start with no junk and no old driver problems.</li>
+</ul>
+<p>Most people want the clone. Choose the clean install if the old Windows has been upgraded across several versions, if the machine is full of manufacturer software, or if it has had strange errors you never fixed.</p>
+
+<h2>What you need</h2>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>Item</th><th>Rough price</th><th>Notes</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1 TB NVMe SSD</td><td>$45–$60</td><td>Only if the machine has an M.2 slot</td></tr>
+    <tr><td>1 TB 2.5-inch SATA SSD</td><td>$40–$60</td><td>Works on almost everything from 2012 on</td></tr>
+    <tr><td>500 GB version of either</td><td>$30–$40</td><td>Enough for Windows and a few games</td></tr>
+    <tr><td>USB-to-SATA adapter or enclosure</td><td>$10–$20</td><td>For cloning. Some adapters are USB 2.0 and slow</td></tr>
+    <tr><td>USB flash drive, 8 GB or bigger</td><td>$5–$8</td><td>For the Clonezilla or Windows installer</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Buy the drive new. A used drive has unknown wear, and the money you save is small next to the risk to your files.</p>
+
+<h2>Step 1: Back up before anything else</h2>
+<p>Do this even if you plan to clone, and even if you have done it before. A clone reads the old drive from start to finish, and a drive that is already failing can stop working during that read.</p>
+<ul>
+  <li>Copy your photos, documents and anything you wrote to an external drive or a cloud folder you already pay for.</li>
+  <li>Write down the programs you use, so you can reinstall them if you need to.</li>
+  <li>If the drive is encrypted with BitLocker, save the recovery key somewhere other than that drive.</li>
+  <li>A machine that came with Windows 10 or 11 has a digital license tied to the motherboard, so you will not need a product key.</li>
+</ul>
+
+<h2>Step 2: Check that the new drive fits and has room</h2>
+<p>Open the case or the laptop's bottom panel and look at what the old drive is. A 2.5-inch SATA drive slides into a bay with two cables. An M.2 drive is a small stick that screws flat onto the board. Some machines have both.</p>
+<p>Then check free space. For a clone, the new drive must be at least as big as the space the old drive is <em>using</em>, not as big as the old drive itself. If your 500 GB drive is half full, a 500 GB replacement is fine. Delete old downloads and temporary files first to make the gap wider.</p>
+<p>Run CrystalDiskInfo, a free tool, on the old drive. It shows a health status and a power-on hours count. If it is already marked as failing, copy your files now and plan a clean install.</p>
+
+<h2>Step 3: Connect the new drive</h2>
+<p>On a desktop, the easy way is to leave the old drive in place and connect the new one to a spare SATA port, or through a USB-to-SATA adapter. On a laptop with one bay, the adapter is the only option.</p>
+<p>If the machine has a free M.2 slot, you can often install the new drive beside the old one and clone across with no adapter. Check the board layout first: some laptops have a single slot.</p>
+
+<h2>Step 4: Clone the drive</h2>
+<p>Clonezilla is free and open source, and it does the job with no account and no license key. The steps look technical and are not, once you are in the menus.</p>
+<ol>
+  <li>Download the Clonezilla live file and write it to a USB stick with Rufus or balenaEtcher.</li>
+  <li>Boot the computer from that USB stick. You may need to press F12, F10 or Esc at power-on to pick the boot device.</li>
+  <li>Choose the default language and keyboard, then pick <strong>device-device</strong> mode, then <strong>disk to local disk</strong>.</li>
+  <li>Select the old drive as the source, then the new drive as the target. Read the sizes on screen twice. If you pick the wrong one, you erase the drive you meant to keep.</li>
+  <li>Confirm, and wait. A 400 GB copy takes roughly an hour over SATA, and longer over a slow USB adapter.</li>
+</ol>
+<p>Some drive brands give you a free cloning tool for their own drives: Samsung Data Migration for Samsung drives, and Acronis True Image for Western Digital drives. They are simpler than Clonezilla, but they only work with that brand.</p>
+
+<h2>Step 5: Boot from the new drive</h2>
+<p>Shut down and disconnect the old drive. This is the step people skip, and it causes the most confusion: if both drives are connected, the computer may keep booting from the old one and none of your work shows up.</p>
+<ul>
+  <li>On a desktop, unplug the old drive's SATA cables and leave them out for now.</li>
+  <li>On a laptop, take the old drive out and put the new one in its place.</li>
+  <li>Start the machine. If it does not find Windows, go into the BIOS and set the new drive as the first boot device.</li>
+</ul>
+<p>Windows usually activates itself again on the same computer, because the license is tied to the hardware. If it asks, choose the option to troubleshoot and pick the machine you are on.</p>
+
+<h2>Step 6: Check it, then deal with the old drive</h2>
+<p>Use the computer for a day before you wipe anything. Open your usual programs, check that your browser still has its bookmarks, and look at how much free space the new drive reports.</p>
+<p>Keep the old drive for a week or two. Then put it in a USB enclosure and use it for backups, or wipe it and sell it.</p>
+
+<h2>If you chose the clean install instead</h2>
+<p>Microsoft's own Media Creation Tool is free and makes a Windows USB installer. Leave the old drive in place, boot the installer from the USB stick, choose a custom install, and select only the new drive. Then copy your files back from your backup and reinstall your programs. Plan for an hour plus the time to reinstall what you use.</p>
+<p>One warning for older machines: if the computer cannot run Windows 11, remember that Microsoft ended standard support for Windows 10 in October 2025. Check the current support page before you spend $50 on a drive for a machine you may replace soon.</p>
+
+<h2>Problems people hit</h2>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>What you see</th><th>What it usually means</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Clone fails near the end</td><td>The new drive is smaller than the space in use. Free up space and try again.</td></tr>
+    <tr><td>It boots the old Windows</td><td>Both drives are connected. Take the old one out and try again.</td></tr>
+    <tr><td>Failed to boot after cloning</td><td>The BIOS boot order is wrong, or the clone used the wrong mode. Set the new drive first.</td></tr>
+    <tr><td>Slow startup on the new drive</td><td>The drive is in a USB enclosure, or the SATA mode in the BIOS is set to IDE instead of AHCI.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Is it worth the effort?</h2>
+<p>For $30 to $60 and a couple of hours, an old computer stops feeling old. That is the best value in cheap PC building, and it is the first thing to do before you spend money on memory or a graphics card. Both of those help, but neither one fixes a slow drive. When you are ready for the next step, read <a href="/posts/five-cheap-upgrades-that-actually-help/">the five cheap upgrades that actually help</a>.</p>
