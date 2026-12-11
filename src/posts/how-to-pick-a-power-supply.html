@@ -1,0 +1,98 @@
+---
+title: How to pick a power supply for a cheap PC
+summary: How much power a budget build really needs, which label numbers matter, the connectors to check, and the cheap units that can take your whole computer with them.
+date: 2026-12-11
+category: Build guide
+---
+<p>Most people building a cheap PC spend the budget on the graphics card and buy the cheapest power supply that turns on. That is the one place where saving $20 can cost you the whole computer.</p>
+
+<p>The power supply turns the wall current into the low voltages your parts need. When a bad one fails, it can send a spike into the motherboard, the graphics card and your drives. Cheap units also exaggerate their wattage on the box. This guide covers what a budget build really needs, what the label means, and which units to skip. Prices are rough US ranges for late 2026, not live quotes.</p>
+
+<!-- PHOTO PLACEHOLDER
+     Real photograph needed: a power supply held so its side label is readable, next to
+     the 24-pin and PCIe cables, on a plain table.
+     Save as: /assets/img/power-supply-label.jpg (about 1600px wide, under 200 KB)
+     Alt text: "A desktop power supply on a table with its wattage label facing the camera and two cables beside it."
+     Replace the figure below with that image.
+-->
+<figure class="photo-placeholder">
+  <div class="photo-placeholder__frame" role="img" aria-label="Photo placeholder: a desktop power supply with its side label facing the camera, next to its cables.">Photo placeholder<br>The side label, readable, next to the cables.</div>
+  <figcaption><strong>Photo to add:</strong> the label is the whole point of this guide, so shoot it flat and in good light.</figcaption>
+</figure>
+
+<h2>How much power you actually need</h2>
+<p>Less than the box suggests. A gaming PC with one graphics card does not pull 800 watts. The processor and the graphics card are the two big users, and both are modest in a cheap build.</p>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>Build</th><th>Typical draw in a game</th><th>Supply to buy</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Office PC plus a GTX 1650</td><td>About 200–250 W</td><td>400–450 W</td></tr>
+    <tr><td>i5-9400F plus a GTX 1660 Super</td><td>About 250–300 W</td><td>450–550 W</td></tr>
+    <tr><td>Ryzen 5 5600 plus an RX 6600</td><td>About 300–350 W</td><td>550–600 W</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Add 100 to 150 watts of headroom to the draw, then buy the nearest size that a good brand sells. A 550 W unit from a known brand covers almost every cheap build. Buying 1000 W does not make the computer safer. It just costs more.</p>
+
+<h2>Read the label, not the front of the box</h2>
+<ul>
+  <li><strong>The 12 V line.</strong> The processor and the graphics card run on 12 volts. A good unit sends almost all of its power there. A "600 W" unit that offers only 25 amps on 12 V is really a 300 W unit, because 25 times 12 is 300. The label lists amps, so do that multiplication yourself.</li>
+  <li><strong>One strong 12 V rail.</strong> A single rail is normal today and it is simpler. Cheap units sometimes split the 12 V into small rails that shut down under a short spike from a modern card.</li>
+  <li><strong>The 80 Plus badge.</strong> This is an efficiency rating: 80 Plus, Bronze, Gold, Platinum, Titanium. Bronze is fine for a budget build. The badge says nothing about build quality or safety, so treat it as one small clue.</li>
+  <li><strong>Continuous wattage.</strong> "Peak" or "max" wattage is a marketing number. You want the continuous rating, the one the unit can hold all day.</li>
+</ul>
+
+<h2>Check the connectors before you pay</h2>
+<p>A supply with the right wattage and the wrong cables is useless. Look for these on the listing or the box.</p>
+<ul>
+  <li><strong>24-pin main cable.</strong> Every desktop board needs one.</li>
+  <li><strong>4+4 pin CPU cable.</strong> This is the one people forget. A 65 W chip needs a single 8-pin connection, and a 4+4 cable covers it.</li>
+  <li><strong>One 6+2 pin PCIe cable</strong> for the graphics card. You need two only if the card itself has two sockets.</li>
+  <li><strong>SATA power for each drive.</strong> Two to four connectors is normal and enough.</li>
+  <li><strong>Cable length.</strong> In a tall case with the supply at the bottom, a short CPU cable may not reach the top of the board. Most listings give lengths.</li>
+</ul>
+
+<h2>Size, shape and office PCs</h2>
+<p>A normal desktop case takes an ATX supply, about 150 mm wide and 86 mm tall. Small cases may need the smaller SFX size. Measure the space before you order, and check the photos in the listing.</p>
+<p>Used office desktops are a special case. Dell, HP and Lenovo often fit a supply in a shape that only suits that model, rated 180 to 260 W, with no PCIe cables at all. You can rarely put a normal ATX unit in one without an adapter, and adapters are a bad idea. If the machine has no 6-pin or 8-pin cable, buy a card that draws its power from the slot, such as a low-profile GTX 1650. The <a href="/posts/old-office-pc-into-gaming-machine/">office PC guide</a> goes through those machines one by one.</p>
+
+<h2>Buy this one part new</h2>
+<p>Every other part in a cheap build can come from a used listing. The power supply is the exception. You cannot see how worn the parts inside are, and a used unit may have spent five years at full load in a hot case. It also has no warranty left, and the warranty is much of what you pay for.</p>
+<p>A new 550 W unit from a known brand costs $50 to $70. That is close to used prices, and it protects $300 of other parts.</p>
+
+<h2>Skip these</h2>
+<ul>
+  <li><strong>No-name units with huge wattage and a low price.</strong> A $30 "800 W" unit is the classic way to lose a motherboard.</li>
+  <li><strong>Units with no model number.</strong> If you cannot find a review of that exact model, do not buy it.</li>
+  <li><strong>Molex or SATA to PCIe adapters.</strong> They push current through wires that were never meant to carry it.</li>
+  <li><strong>Big wattage for a small build.</strong> 1000 W adds nothing to a 350 W computer.</li>
+  <li><strong>Very old designs from before 2015.</strong> Some cannot hold 12 V steady with a modern card, and they are cheap for that reason.</li>
+  <li><strong>RGB lighting and sleeved cable kits.</strong> That money belongs in the graphics card.</li>
+</ul>
+
+<h2>Units people actually buy</h2>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>Model</th><th>Rough price</th><th>Note</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Corsair CX550 or CX650</td><td>$50–$70</td><td>Common, and enough for a budget build</td></tr>
+    <tr><td>MSI MAG A550BN or A650BN</td><td>$50–$70</td><td>Simple unit with the cables you need</td></tr>
+    <tr><td>be quiet! System Power or Pure Power, 500–600 W</td><td>$60–$85</td><td>Quiet fan</td></tr>
+    <tr><td>EVGA 500 BR or 600 BR</td><td>$45–$60</td><td>Basic, and fine for a GTX 1660 Super</td></tr>
+    <tr><td>Seasonic Focus GX-550</td><td>$85–$110</td><td>Costs more, built for long use</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Any of these will run a computer with one mid-range card. The cheapest one with the right connectors is the sensible buy. You are paying for a known brand and a real warranty, not for watts.</p>
+
+<h2>Two things people get wrong after they buy</h2>
+<p><strong>Do not mix cables between brands.</strong> Use the cables that came in the box. The supply end of a cable can be wired differently from one brand to the next, and a wrong cable can destroy a drive. If you lose one, order it for that exact model.</p>
+<p><strong>Do not put the supply fan against a solid panel.</strong> Many cases let you mount the unit with the fan up or down. Point the fan at open air, and keep the machine off carpet so it can breathe.</p>
+
+<h2>What this means for your budget</h2>
+<p>Set aside $50 to $70 for the power supply before you pick the graphics card. If that leaves too little, buy a smaller card, not a worse supply. A GTX 1650 at $100 behind a good 450 W unit will run for years. A faster card behind a $25 no-name unit may not last the month.</p>
+<p>Once that is settled, the rest is easy. Start with an SSD, add memory second, then the card. The <a href="/posts/five-cheap-upgrades-that-actually-help/">five cheap upgrades</a> guide gives that order, and the <a href="/posts/best-used-pc-parts-under-100/">used parts under $100</a> list covers what to buy with what is left.</p>
