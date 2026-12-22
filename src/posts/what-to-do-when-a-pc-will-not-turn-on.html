@@ -1,0 +1,87 @@
+---
+title: What to do when a PC will not turn on
+summary: A step-by-step check for a desktop with no power or no picture, from the wall outlet to the power supply, with the parts, prices and the point where you should stop.
+date: 2026-12-20
+category: Troubleshooting
+---
+<p>A computer that will not turn on is rarely dead. Most of the time the cause is a loose cable, a switched-off power supply, a seat of memory that worked loose, or a $3 coin battery. This guide checks the cheap causes first, then the ones that cost money.</p>
+
+<p>Prices are rough US ranges for late 2026, not live quotes. The steps are for a desktop tower. Laptop steps are shorter and come near the end.</p>
+
+<!-- PHOTO PLACEHOLDER
+     Real photograph needed: the back of a desktop tower with the power cable, the
+     small power supply switch and the monitor cable, with a hand pressing the case
+     power button on the front.
+     Save as: /assets/img/pc-back-cables.jpg (about 1600px wide, under 200 KB)
+     Alt text: "The back of a desktop PC showing the power cable and the power supply switch, with a hand on the power button."
+     Replace the figure below with that image.
+-->
+<figure class="photo-placeholder">
+  <div class="photo-placeholder__frame" role="img" aria-label="Photo placeholder: the back of a desktop PC showing the power cable and switch, with a hand on the power button.">Photo placeholder<br>Back of the PC, power switch and cable.</div>
+  <figcaption><strong>Photo to add:</strong> show the power supply switch and the power cable clearly. Most people miss the switch.</figcaption>
+</figure>
+
+<h2>First, name the problem</h2>
+<p>Three faults look alike but have different causes. Decide which one you have before you open anything.</p>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>What you see</th><th>Likely cause</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>No lights, no fans, no sound</td><td>Power path: outlet, cable, switch, power supply</td></tr>
+    <tr><td>Fans spin but the screen stays black</td><td>Monitor cable, monitor input, memory, graphics card</td></tr>
+    <tr><td>Starts for a second, then stops, or turns on and off in a loop</td><td>Power supply or a shorted part</td></tr>
+    <tr><td>Beeps or a blinking light, nothing on screen</td><td>The board found a fault. It is telling you which one.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>The free checks, in order</h2>
+<ol>
+  <li><strong>Test the outlet.</strong> Plug a lamp or a phone charger into the same socket. A tripped breaker or a dead power strip is common.</li>
+  <li><strong>Find the small switch on the back of the power supply.</strong> It says I or O. Set it to I. On older units there may also be a red voltage switch. In the US it should read 115 V.</li>
+  <li><strong>Re-plug the power cable at both ends.</strong> Unplug it from the PC and the wall, then push it back in firmly.</li>
+  <li><strong>Drain the power.</strong> With the cable out, press and hold the front power button for five seconds. Plug in again and try.</li>
+  <li><strong>Try another cable.</strong> A new power cable is $8 to $12.</li>
+  <li><strong>Press the front power button firmly.</strong> Dust and crumbs stop many buttons from making contact. Some cases also have a small reset button next to it. Do not mix them up.</li>
+</ol>
+<p>If the PC now starts, stop here. One of these free steps was the fix.</p>
+
+<h2>Open the case and look</h2>
+<p>If nothing has worked, shut down by switching the power supply off, unplug the cable, and hold the power button for five seconds. Take the side panel off and touch the bare metal frame to ground yourself.</p>
+<ul>
+  <li><strong>Check the two power plugs on the motherboard.</strong> One is a wide 24-pin plug. The other is a 4-pin or 8-pin plug near the processor. Both must be fully in, with no gap on one side.</li>
+  <li><strong>Look for a small light on the motherboard.</strong> If it glows while the PC is plugged in, power is reaching the board. If it stays dark, the power supply or the board is the problem.</li>
+  <li><strong>Look for a burnt smell or scorch marks.</strong> Brown marks on a plug or a plastic smell means stop and show a repair shop or replace the part. Do not keep trying to start it.</li>
+  <li><strong>Check the small cylinders on the board.</strong> These are capacitors. Their tops should be flat. A bulging or crusty top means the board is bad.</li>
+</ul>
+<p>Never open the power supply itself. Its parts hold a charge after the cable is out. Blow dust out of it through the outside grille and hold the fan still. The <a href="/posts/clean-dust-and-fix-heat-in-an-old-desktop/">cleaning guide</a> covers the safe way.</p>
+
+<h2>Test the power supply ($10–$15)</h2>
+<p>Buy a power supply tester at $10 to $15. It is safer than the paperclip trick you may find online. Unplug every power cable from the PC, plug the two ends into the tester, and switch on the supply. The tester lights tell you if each output works.</p>
+<p>A dead supply is the most common real fault. If yours is a normal ATX size, a new 500 to 550 W unit from a known brand costs $50 to $70. Examples are the Corsair CX550 and the MSI MAG A550BN. The <a href="/posts/how-to-pick-a-power-supply/">power supply guide</a> covers the labels and the connectors.</p>
+<p>Office desktops from Dell, HP and Lenovo often use a supply of their own size and plug. A new one from the maker can cost more than the PC is worth. A used matching unit from an online marketplace is $20 to $40. Check the part number on the old supply label first.</p>
+
+<h2>Reset the board with a coin battery ($2–$4)</h2>
+<p>A bad setting can stop a PC at the very first screen. The board keeps its settings in a small coin battery, a CR2032, at $2 to $4. With the cable out, pop the battery out, wait five minutes, and put it back with the plus sign up. Then plug in and start the PC. Many boards also have two pins marked CLEAR_CMOS.</p>
+
+<h2>If the fans spin but the screen stays black</h2>
+<ol>
+  <li><strong>Check the monitor cable.</strong> It must be in the graphics card, not the motherboard, and the monitor must be on and set to the right input.</li>
+  <li><strong>Try another cable or another monitor.</strong> An HDMI cable is $6 to $12. A monitor that worked yesterday can fail too.</li>
+  <li><strong>Unplug every USB device except the keyboard and mouse.</strong> A failing USB device can stop the boot. This is free and takes a minute.</li>
+  <li><strong>Seat the memory again.</strong> Take each stick out, push it back until the two clips click, and try again. The <a href="/posts/how-to-add-ram-to-an-old-pc/">RAM guide</a> shows how.</li>
+  <li><strong>Seat the graphics card again.</strong> Take it out, push it back until the latch clicks, and check the power cable on the card. If the card is brand new, the <a href="/posts/how-to-add-a-cheap-graphics-card/">graphics card guide</a> has a fault list.</li>
+</ol>
+
+<h2>Beeps and blinking lights</h2>
+<p>If the PC beeps or blinks a pattern, write it down. One short beep is normal on many boards. Two or more, or one long beep, means the board stopped at a check. On a Dell or HP, count the amber light flashes and the beeps. Then search for your exact model and that pattern. It usually points to memory, the graphics card or the power supply.</p>
+<p>If the PC starts and stops in a loop, remove the graphics card and the drives, then try again. If it stays on, add the parts back one at a time to find the one that starts the loop.</p>
+
+<h2>Laptops</h2>
+<p>On a laptop, check the charger brick: does its light come on? Try another outlet and, if you can, another matching charger at $20 to $40. Hold the power button down for 15 seconds, then plug in and try again. A laptop that still shows no light is a board or battery repair at $80 and up. On a machine older than five years, that is often more than the laptop is worth.</p>
+
+<h2>When to stop and replace</h2>
+<p>Add the cost before you buy. A tester, a new supply and a battery are $65 to $90, which is fair for a desktop from 2016 or later. Stop if the repair costs more than $100, if the board shows burn marks, or if the PC is from before 2015 or has DDR3 memory.</p>
+<p>In those cases, put the money toward a used mini tower office desktop from 2019 or later at $70 to $150. The <a href="/posts/check-a-used-pc-before-buying/">used PC checklist</a> shows how to test one, and the <a href="/posts/old-office-pc-into-gaming-machine/">office PC guide</a> shows which models make a good gaming machine.</p>
