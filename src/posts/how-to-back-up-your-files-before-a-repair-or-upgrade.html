@@ -1,0 +1,90 @@
+---
+title: How to back up your files before a repair or upgrade
+summary: Free ways to copy your files to an external drive, a USB stick or the cloud, how to check the backup is good, and what to do before you open the case.
+date: 2026-12-25
+category: How-to
+---
+<p>Any repair or upgrade has a small chance of going wrong. A new memory stick can arrive dead, a Windows install can fail, or a drive can quit halfway through a copy. A backup is one copy of your files on a different drive, made before you start.</p>
+
+<p>This guide covers the free ways to make that copy, how to prove it is good, and what to do before you open the case. Prices are rough US ranges for late 2026, not live quotes.</p>
+
+<!-- PHOTO PLACEHOLDER
+     Real photograph needed: a portable external hard drive and a USB flash drive
+     beside an open laptop, with a folder of copied photos and documents on the
+     screen.
+     Save as: /assets/img/backup-drive-and-usb.jpg (about 1600px wide, under 200 KB)
+     Alt text: "A portable external hard drive and a USB flash drive beside a laptop showing a folder of copied files."
+     Replace the figure below with that image.
+-->
+<figure class="photo-placeholder">
+  <div class="photo-placeholder__frame" role="img" aria-label="Photo placeholder: a portable hard drive and a USB stick beside a laptop showing copied files.">Photo placeholder<br>The backup drive and stick, before the repair.</div>
+  <figcaption><strong>Photo to add:</strong> show the drive and the stick together, with the copied folders visible on the laptop screen.</figcaption>
+</figure>
+
+<h2>Where to put the copy</h2>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>Option</th><th>Names to look for</th><th>Rough price</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Portable hard drive</td><td>WD Elements, Seagate Portable, Toshiba Canvio</td><td>1 TB $105–$130; 2 TB about $130–$170</td></tr>
+    <tr><td>USB stick</td><td>Any brand, USB 3.0, 64 GB or bigger</td><td>64 GB $10–$12; 128 GB about $14</td></tr>
+    <tr><td>Spare drive in a USB enclosure</td><td>A 2.5-inch or 3.5-inch SATA drive you already own</td><td>Enclosure $10–$20</td></tr>
+    <tr><td>Cloud storage</td><td>OneDrive, Google Drive, Dropbox</td><td>Free: OneDrive 5 GB, Google Drive up to 15 GB shared with Gmail and Photos, Dropbox 2 GB. About 100 GB costs $1.99 a month from Google One or Microsoft 365 Basic.</td></tr>
+  </tbody>
+</table>
+</div>
+<p>A 2 TB drive is the better value if you have photos, videos or games to keep. A USB stick is enough for documents, and the free cloud space is small, so use it for the files you cannot lose.</p>
+<p>Buy the backup drive new. The saving on a used one is small next to the risk.</p>
+
+<h2>What to save and what to skip</h2>
+<p>Do not copy the whole drive unless you want to. Start with these:</p>
+<ul>
+  <li><strong>Your folders.</strong> Documents, Pictures, Videos, Music and the Desktop.</li>
+  <li><strong>Browser data.</strong> Export your bookmarks to a file in the browser settings. Passwords sync with your browser account.</li>
+  <li><strong>Game saves.</strong> Steam saves most games in the cloud. Other saves are usually in Documents or AppData in your user folder.</li>
+  <li><strong>Your program list</strong> and any license keys, in a text file on the backup drive, for a Windows reinstall.</li>
+</ul>
+<p>Skip the Windows folder, Program Files and your downloads. A folder in OneDrive or Google Drive syncs to the cloud, but sync is not a backup: delete a file on the PC and it disappears online too. Copy the important ones to the drive as well.</p>
+
+<h2>How many copies</h2>
+<p>One copy is better than none, and two is safer, since a backup drive can fail too. The old rule is three copies on two kinds of storage, with one kept somewhere else: on the PC, on the external drive, and in the cloud or at a relative's house.</p>
+<p>Keep the backup drive unplugged on a shelf when you are not using it. A drive that is always plugged in can be lost to a power surge, a theft or ransomware.</p>
+
+<h2>Free tools that do the copy</h2>
+<p><strong>File History</strong> is built into Windows 10 and 11. Plug in the drive, open Control Panel, then System and Security, then Save backup copies of your files with File History. Pick the drive and select Turn on. It copies your libraries and Desktop every hour and keeps older versions. If it says "Reconnect your drive" while the drive is plugged in, install pending Windows updates and select Run now. A plain copy with File Explorer works too.</p>
+<p><strong>Windows Backup</strong>, the newer app in Windows 11, saves folders and settings to OneDrive only, so it is a second copy, not the only one.</p>
+<p><strong>A system image</strong> copies the whole Windows drive, so you can put the PC back as it was. It still lives in Control Panel under Backup and Restore (Windows 7), but Microsoft has listed it as deprecated since 2017: it is no longer developed. It is all or nothing and needs a drive at least as big as the original. Do not make it your only backup.</p>
+<p><strong>Free backup programs</strong> copy folders or make an image on a schedule. Search for Hasleo Backup Suite Free, EaseUS Todo Backup Free, AOMEI Backupper Standard or Veeam Agent for Windows Free. Macrium Reflect Free was retired in January 2024, so ignore old guides that name it. FreeFileSync mirrors one folder to another.</p>
+<p><strong>On a Mac</strong>, Time Machine is built in. Open System Settings, then Time Machine, and choose the drive. It erases the drive the first time, so move anything you need off it first.</p>
+
+<h2>Check that the backup is good</h2>
+<p>A backup you have never opened is only a hope. Do these checks before you touch the PC:</p>
+<ol>
+  <li><strong>Open files from the drive.</strong> Plug it into another computer if you can, and open a few photos, a document and a video. They must open, not just show a name.</li>
+  <li><strong>Compare the sizes.</strong> Right-click a folder, select Properties, and compare the file count and size with the folder on the PC.</li>
+  <li><strong>Restore one file.</strong> Copy a file from the backup back to the Desktop and open it. That is the job you will do if the repair goes wrong.</li>
+  <li><strong>Check the date.</strong> Open File History or your backup program and look at when the last copy ran. If the date is old, run it again.</li>
+  <li><strong>Make the rescue USB.</strong> If you made a full image, build its rescue USB now and boot from it once to see that it finds the image. Hasleo, EaseUS, AOMEI and Veeam all offer this. An untested rescue USB often fails when you need it.</li>
+  <li><strong>Check the backup drive.</strong> CrystalDiskInfo is a free tool that reads the drive's health. It should say Good.</li>
+</ol>
+
+<h2>Before you open the case</h2>
+<ol>
+  <li><strong>Finish the backup and close every program.</strong> Shut Windows down normally.</li>
+  <li><strong>Write down your Windows edition</strong>, Home or Pro, from Settings, System, About. A PC that came with Windows 10 or 11 has a digital license tied to the motherboard.</li>
+  <li><strong>Save your BitLocker key.</strong> If the drive is encrypted, the PC may ask for a recovery key after a repair. Sign in to your Microsoft account and look for your BitLocker recovery keys, or print the key. Without it, the files stay locked.</li>
+  <li><strong>Photograph the inside.</strong> Take a photo of the cables and fan connectors before you unplug anything. The <a href="/posts/how-to-add-ram-to-an-old-pc/">memory guide</a> and the <a href="/posts/clean-dust-and-fix-heat-in-an-old-desktop/">dust and heat guide</a> show what you will see.</li>
+  <li><strong>Remove all power.</strong> Unplug the power cable. Press and hold the power button for five seconds to drain what is left in the board.</li>
+  <li><strong>Ground yourself.</strong> Touch the bare metal of the case frame before you touch a part. Work on a table, not on carpet. An anti-static wrist strap costs $5 to $8.</li>
+</ol>
+<p>On a laptop, unplug the charger and take out the battery if it comes out. Some laptops have clips that break the first time, so back up before you open one.</p>
+
+<h2>If the PC will not start</h2>
+<p>On a desktop, take the drive out and connect it to a working PC with a USB-to-SATA adapter or enclosure at $10 to $20, then copy your folders. An M.2 drive needs its own USB enclosure, so check the drive size and key before you buy one.</p>
+<p>You can also start the sick PC from an 8 GB USB stick with Linux Mint at $5 to $8. Search for Linux Mint, write it with Rufus on another PC, and boot from it. Mint runs from the stick without installing, so you can copy files to an external drive. An encrypted drive still needs the BitLocker key. If the drive clicks or ticks, copy your most important folders first.</p>
+<p>If the PC has no power at all, the <a href="/posts/what-to-do-when-a-pc-will-not-turn-on/">no power checklist</a> covers the cheap causes before you open anything.</p>
+
+<h2>Do it before the repair</h2>
+<p>Copy your folders to a new external drive, open three files from it, save your BitLocker key and note your Windows edition. Then shut down, unplug the power cable and press the power button for five seconds. The <a href="/posts/move-windows-to-a-new-ssd/">SSD guide</a> covers the job most people back up for. With a good copy on the shelf, a failed repair is an afternoon, not a loss.</p>
