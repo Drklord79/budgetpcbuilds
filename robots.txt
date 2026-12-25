@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drklord79.github.io/budgetpcbuilds/sitemap.xml
