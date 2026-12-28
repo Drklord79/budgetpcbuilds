@@ -1,0 +1,99 @@
+---
+title: Why a PC shuts down or restarts by itself
+summary: How to find the cause of a computer that shuts down or restarts on its own, with the free logs and tests to run first, the cheap parts that fix it most often, and when to stop.
+date: 2026-12-28
+category: Troubleshooting
+---
+<p>A computer that turns off or restarts by itself is annoying. Most of the time the cause is heat, a tired power supply, a loose memory stick or a Windows update. Only a few cases mean the PC is near the end.</p>
+
+<p>This guide is for a Windows 10 or 11 desktop or laptop that works fine for a while, then switches off or restarts without warning. Start with the free checks, and buy a part only when a test points at one. Prices are rough US ranges for late 2026, not live quotes.</p>
+
+<!-- PHOTO PLACEHOLDER
+     Real photograph needed: a monitor showing the Windows Reliability Monitor with
+     red critical event marks, next to an open desktop case on a table.
+     Save as: /assets/img/reliability-monitor-shutdown.jpg (about 1600px wide, under 200 KB)
+     Alt text: "A monitor showing Windows Reliability Monitor with red critical event marks beside an open desktop PC case."
+     Replace the figure below with that image.
+-->
+<figure class="photo-placeholder">
+  <div class="photo-placeholder__frame" role="img" aria-label="Photo placeholder: a monitor showing Windows Reliability Monitor with red critical event marks, beside an open desktop PC case.">Photo placeholder<br>The reliability history that shows each shutdown.</div>
+  <figcaption><strong>Photo to add:</strong> show the red X marks in Reliability Monitor clearly on the screen, with the open case beside it.</figcaption>
+</figure>
+
+<h2>Name the fault first</h2>
+<p>The same symptom can have two or three causes. Decide which type you have before you touch a part.</p>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>What you see</th><th>Where to look first</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>A black screen, then it starts again, with no blue screen</td><td>Power: outlet, cable, power supply, or heat</td></tr>
+    <tr><td>A blue screen with a stop code, then a restart</td><td>Memory, a driver, or Windows</td></tr>
+    <tr><td>A restart at about the same time each day, or right after updates</td><td>A planned restart from Windows Update or a program</td></tr>
+    <tr><td>It shuts down only in a game or a long video</td><td>Heat or the power supply under load</td></tr>
+    <tr><td>A laptop shuts down only when the charger is out</td><td>The battery</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Read the log first (free)</h2>
+<p>Windows records each shutdown. Two tools that come with Windows show the record.</p>
+<ul>
+  <li><strong>Reliability Monitor.</strong> Press Windows and R, type perfmon /rel, and press Enter. Each red X is a critical event. Select one to see what failed and when.</li>
+  <li><strong>Event Viewer.</strong> Right-click Start, select Event Viewer, open Windows Logs, then System. Select Filter Current Log and enter these IDs: 41, 6008, 1001, 1074.</li>
+</ul>
+<p>Then read what the IDs mean:</p>
+<ul>
+  <li><strong>41 and 6008.</strong> The PC stopped without a clean shutdown. The event proves the PC died. It does not say why, and it is not proof that the power supply is bad.</li>
+  <li><strong>1074.</strong> A program or Windows Update asked for the restart. Open the event and read the name. If an update is named, set your active hours under Settings, Windows Update, Advanced options, Active hours.</li>
+  <li><strong>1001.</strong> Windows saved a blue screen report, often with a stop code or a named file. Search for that code or file name to find the usual fix.</li>
+</ul>
+<p>If a blue screen flashes for only a second, turn off the automatic restart. Press Windows and R, type sysdm.cpl, open the Advanced tab, then select Settings under Startup and Recovery. Clear Automatically restart. The next blue screen will stay on screen long enough to read or photograph. Saved reports sit in C:\Windows\Minidump.</p>
+
+<h2>The free checks, in order</h2>
+<ol>
+  <li><strong>Unplug every USB device except the keyboard and mouse.</strong> A failing stick or dock can reset the PC.</li>
+  <li><strong>Move the power strip and the PC.</strong> A heater or a vacuum on the same strip can trip it. Plug the PC straight into the wall for a day, and keep the case off carpet.</li>
+  <li><strong>Re-plug the power cable at both ends.</strong> A loose plug can break contact when the desk moves.</li>
+  <li><strong>Watch the temperature under load.</strong> Start HWiNFO64, a free sensor tool, in Sensors-only mode, then run the game that shuts the PC down. A processor near 90 to 100 °C is too hot. The <a href="/posts/clean-dust-and-fix-heat-in-an-old-desktop/">dust and heat guide</a> covers the cleaning.</li>
+  <li><strong>Check the drive.</strong> CrystalDiskInfo is free. Start it and read the health of each drive. If it does not say Good, copy your files to another drive today.</li>
+</ol>
+
+<h2>Test the memory</h2>
+<p>Bad memory is a common cause of blue screens and sudden restarts, and the test is free.</p>
+<ol>
+  <li><strong>Quick check.</strong> Press Windows and R, type mdsched, and press Enter. Pick the option to restart now. The test runs before Windows starts and takes about 15 minutes on most PCs.</li>
+  <li><strong>Longer check.</strong> Download MemTest86 Free and write it to a USB stick, then start the PC from the stick. The free edition runs up to four passes. Let it finish, or stop when errors appear.</li>
+  <li><strong>Find the bad stick.</strong> An error means a memory stick or its slot is the problem. Turn the PC off, take the sticks out, push them back until the clips click, and test again. If errors stay, test one stick at a time.</li>
+</ol>
+<p>The <a href="/posts/how-to-add-ram-to-an-old-pc/">memory guide</a> shows how to take a stick out and put it back. A used matching 8 GB DDR4 stick costs $15 to $25, and 8 GB of DDR3 costs $10 to $20.</p>
+
+<h2>Cool it down</h2>
+<p>A PC that shuts down only in games is often just hot. Dust blocks the cooler, the fan cannot keep up, and the board cuts power to protect the processor. Blow the dust out with compressed air at $8 to $12. If the temperature stays near 90 to 100 °C after a good cleaning, replace the thermal paste at $5 to $10 with Arctic MX-4 or Noctua NT-H1, and add a case fan at $8 to $12, such as an Arctic P12. </p>
+
+<h2>Test the power supply ($10–$15)</h2>
+<p>The power supply is the part people blame first, and it is often not the cause. Test it before you buy a new one:</p>
+<ol>
+  <li><strong>Use a tester.</strong> A power supply tester costs $10 to $15. Unplug the cables from the PC, connect the two ends to the tester, switch the supply on, and read the lights.</li>
+  <li><strong>Try a known good supply</strong> if you have one, or ask a repair shop to test yours. A weak supply can hold up at idle and fail only under load, so a quick test on a bench may pass.</li>
+</ol>
+<p>Never open the power supply. Its parts hold a charge after the cable is out. If yours has failed, buy a new 500 to 550 W unit at $50 to $70, such as a Corsair CX550 or an MSI MAG A550BN. The <a href="/posts/how-to-pick-a-power-supply/">power supply guide</a> covers the labels and the connectors.</p>
+
+<h2>Stress test the whole PC</h2>
+<p>OCCT is a free stress test tool for personal use, with each test limited to one hour in the free edition. That is enough to find most faults. Start the power supply test with HWiNFO64 open beside it, and note the temperature and which test stops the PC. A PC that stops in a power or graphics test points at the supply or the card. Turn off any memory overclock, called XMP or EXPO, in the BIOS, then test again.</p>
+
+<h2>Windows and drivers</h2>
+<ul>
+  <li><strong>Install Windows updates</strong> until there are none left, then restart the PC yourself.</li>
+  <li><strong>Update the graphics driver</strong> from the card maker's site: NVIDIA, AMD or Intel.</li>
+  <li><strong>Test in Safe Mode.</strong> Hold Shift while you select Restart, then choose Troubleshoot, Advanced options, Startup Settings, and Safe Mode. If the PC stays on all day, a driver or a program is the likely cause.</li>
+</ul>
+
+<h2>Laptops</h2>
+<p>If a laptop shuts down only after you pull the charger out, the battery is worn. A hot or swelled battery can do the same. For the battery's condition, open Command Prompt as administrator, type powercfg /batteryreport, and press Enter. A new battery from the maker may cost a large share of what the laptop is worth, so check the price for your exact model first. If the battery looks swelled, stop using it and get it checked.</p>
+
+<h2>When to stop and replace</h2>
+<p>Add the cost before you buy. A tester, a tube of paste and a case fan come to $25 to $40, and a new power supply adds $50 to $70. That is fair for a desktop from 2016 or later with a working board. Stop if the repair passes $100, if the board shows burn marks, or if the PC is from before 2015 with DDR3 memory.</p>
+<p>In those cases, put the money toward a used mini tower office desktop from 2019 or later at $70 to $150. Before you change any part, copy your files to another drive, because a PC that restarts by itself can stop for good in the middle of a repair.</p>
+<p>Start with the log, do the free checks, then test the memory, the heat and the power supply in that order. Most PCs with these symptoms need only a cleaning, a reseated stick or a new supply.</p>
