@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to install Linux Mint on an old PC | Budget PC Builds</title>
+  <meta name="description" content="How to make a free Linux Mint USB, try it without changes, install it on the whole drive, and get Wi-Fi, drivers and updates working.">
+  <link rel="canonical" href="https://drklord79.github.io/budgetpcbuilds/posts/how-to-install-linux-mint-on-an-old-pc/">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Budget PC Builds">
+  <meta property="og:title" content="How to install Linux Mint on an old PC | Budget PC Builds">
+  <meta property="og:description" content="How to make a free Linux Mint USB, try it without changes, install it on the whole drive, and get Wi-Fi, drivers and updates working.">
+  <meta property="og:url" content="https://drklord79.github.io/budgetpcbuilds/posts/how-to-install-linux-mint-on-an-old-pc/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+
+  <!-- Inline SVG favicon. No extra file, no external request. -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c2410c'/%3E%3Ctext x='16' y='23' font-family='system-ui,sans-serif' font-size='18' font-weight='700' text-anchor='middle' fill='%23fff'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/budgetpcbuilds/assets/styles.css">
+</head>
+<body class="page-post">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="logo" href="/budgetpcbuilds/" aria-label="Budget PC Builds home">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__text">Budget<span class="logo__pc">PC</span>Builds</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/budgetpcbuilds/">Home</a>
+        <a href="/budgetpcbuilds/about/">About</a>
+        <a href="/budgetpcbuilds/contact/">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+      <article class="post">
+        <header class="post__header wrap">
+          <p class="eyebrow">How-to</p>
+          <h1>How to install Linux Mint on an old PC</h1>
+          <p class="post__summary">How to make a free Linux Mint USB, try it without changes, install it on the whole drive, and get Wi-Fi, drivers and updates working.</p>
+          <p class="post__meta"><time datetime="2026-12-31">December 31, 2026</time><span aria-hidden="true">·</span>6 min read</p>
+          <p class="post__note">Prices are rough US used-market ranges, not live quotes.</p>
+        </header>
+
+        <!-- ============================================================
+             AD SLOT 1 of 2 — display ad ABOVE THE POST BODY.
+             Paste your ad network's <script> and <ins> tags inside the
+             .ad-slot div below when you are ready. Keep the label and the
+             reserved height so the page does not jump. No ad code is
+             loaded today on purpose.
+             ============================================================ -->
+        <div class="wrap">
+          <div class="ad-slot ad-slot--leaderboard" aria-label="Advertisement"></div>
+        </div>
+
+        <div class="wrap post__layout">
+          <div class="post__body">
+<p>Your old PC is slow on Windows, or Windows 11 will not run on it. Linux Mint is a free operating system that runs well on older hardware. It needs at least 2 GB of RAM and 20 GB of disk space, and 4 GB of RAM is recommended. It handles browsing, email, video and documents without a license fee.</p>
+
+<p>This guide is for a desktop or laptop that still starts today, on a small budget. You need a second working PC, one USB stick and about an hour. Prices are rough US ranges, not live quotes.</p>
+
+<!-- PHOTO PLACEHOLDER
+     Real photograph needed: a laptop on a desk showing the Linux Mint desktop with the
+     "Install Linux Mint" icon visible, with a USB flash drive beside it.
+     Save as: /assets/img/linux-mint-desktop.jpg (about 1600px wide, under 200 KB)
+     Alt text: "A laptop that shows the Linux Mint desktop, with a USB flash drive on the desk beside it."
+     Replace the figure below with that image.
+-->
+<figure class="photo-placeholder">
+  <div class="photo-placeholder__frame" role="img" aria-label="Photo placeholder: a laptop showing the Linux Mint desktop with a USB flash drive beside it.">Photo placeholder<br>The Linux Mint desktop.</div>
+  <figcaption><strong>Photo to add:</strong> the Mint desktop on an old laptop, with the USB stick beside it.</figcaption>
+</figure>
+
+<h2>Is your PC a good fit?</h2>
+<p>Linux is different from Windows. Check these points before you erase anything.</p>
+<ul>
+  <li><strong>Memory.</strong> Mint runs on 2 GB of RAM, but 4 GB makes it much smoother. The Xfce edition is the lightest, then MATE, then Cinnamon. If your PC has 2 GB, the <a href="/budgetpcbuilds/posts/how-to-add-ram-to-an-old-pc/">RAM upgrade guide</a> shows how to add more for a low price.</li>
+  <li><strong>Windows programs.</strong> Many programs have no Linux version. Firefox, Chrome, LibreOffice and Zoom work. LibreOffice opens Word and Excel files, but complex layouts can move. Tax software and some work programs only run on Windows. Check your must-have programs before you switch.</li>
+  <li><strong>Games.</strong> Steam has a Linux version and a feature called Proton that runs many Windows games. Games with some anti-cheat tools do not run. Check the game's page before you count on it.</li>
+  <li><strong>Your files.</strong> The install can erase the whole drive, so make a backup first. The <a href="/budgetpcbuilds/posts/how-to-back-up-your-files-before-a-repair-or-upgrade/">backup guide</a> lists what to copy.</li>
+  <li><strong>Support.</strong> Mint 22.3 gets security updates until April 2029. That is a long run for a free system on an old PC. The <a href="/budgetpcbuilds/posts/can-an-old-pc-run-windows-11/">Windows 11 check guide</a> also lists free options if you want to compare.</li>
+</ul>
+
+<h2>What you need</h2>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>Item</th><th>Rough price</th><th>Notes</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>USB flash drive, 8 GB or larger</td><td>$5–$8</td><td>All data on it is erased</td></tr>
+    <tr><td>Second working PC with internet</td><td>$0</td><td>To download and write the USB</td></tr>
+    <tr><td>Backup drive</td><td>$0 if you have one</td><td>Or cloud storage you already use</td></tr>
+    <tr><td>Linux Mint</td><td>$0</td><td>Free download</td></tr>
+    <tr><td>USB Wi-Fi adapter</td><td>$10–$20</td><td>Only if the built-in Wi-Fi does not work</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Step 1: Back up your files</h2>
+<p>Copy photos, documents and browser bookmarks to an external drive or a cloud folder now. Then open a few of the copied files to be sure they work. Write down the programs you use and the accounts you sign in to. That list makes the switch much faster.</p>
+
+<h2>Step 2: Make the USB installer</h2>
+<ol>
+  <li>On the working PC, search for <strong>Linux Mint</strong> and open the official site. Go to the download page and get the newest release.</li>
+  <li>Pick an edition. Choose <strong>Cinnamon</strong> for a PC with 4 GB of RAM or more. Choose <strong>Xfce</strong> for an older or low-memory PC.</li>
+  <li>Download the free tool Rufus from its own site. Plug in the USB stick and open Rufus. Pick your stick, pick the Mint file, and choose <strong>GPT</strong> and <strong>UEFI</strong> when the tool asks. The tool erases the stick, so move any files off it first.</li>
+  <li>Click Start and wait 5 to 15 minutes. Close the tool when it says Ready.</li>
+</ol>
+<p>On a Mac or on another Linux PC, the free tool balenaEtcher writes the same file to the stick.</p>
+
+<h2>Step 3: Start the old PC from the USB</h2>
+<ol>
+  <li>Turn the PC off, plug the USB stick in, and turn it on.</li>
+  <li>Tap the boot menu key again and again while it starts. The key is often F12, F11, F10, F8, Esc or Del, and it varies by brand. Many PCs show the key on the first screen.</li>
+  <li>Pick the USB stick from the list. If the stick appears twice, choose the entry with <strong>UEFI</strong> in its name.</li>
+</ol>
+<p>If the PC starts Windows as normal, restart and tap the key again. If the USB will not start at all, go into the BIOS, turn off Secure Boot and Legacy or CSM mode, turn on UEFI, save, and try again. Some PCs need this step; many start fine as they are.</p>
+
+<h2>Step 4: Try Mint before you install</h2>
+<p>The PC now runs Mint from the USB stick. Nothing on the drive changes yet. Give it a minute to reach the desktop, then test the things you use: Wi-Fi, sound, the trackpad, a video, and the printer. If something does not work, you can turn the PC off and nothing is lost. If it works, double-click the <strong>Install Linux Mint</strong> icon on the desktop.</p>
+
+<h2>Step 5: Run the installer</h2>
+<ol>
+  <li>Pick your language and keyboard layout. Click Continue.</li>
+  <li>Leave the box for multimedia codecs ticked if you want music and video files to play. Connect to Wi-Fi if the PC has it.</li>
+  <li>On the install type screen, choose <strong>Erase disk and install Linux Mint</strong> to put Mint on the whole drive and remove Windows. If the PC has a second drive you want to keep, unplug its cable before you start.</li>
+  <li>Set your name, a computer name, a username and a password. The password is needed for software updates, so pick one you can remember.</li>
+  <li>Click Install and wait 10 to 20 minutes. Click Restart when it finishes. Remove the USB stick when the screen tells you to, then press Enter.</li>
+</ol>
+
+<h2>Step 6: Finish the first setup</h2>
+<ul>
+  <li><strong>Driver Manager.</strong> Open the Menu, then Driver Manager. It offers closed-source drivers for some Wi-Fi cards and for Nvidia graphics cards. Install the one it recommends for your card, then restart.</li>
+  <li><strong>Update Manager.</strong> Open it from the taskbar and click Install Updates. Restart if it asks, then check again.</li>
+  <li><strong>Timeshift.</strong> Mint includes Timeshift, a free tool that saves snapshots of the system. Open it, pick a drive with free space, and take one snapshot. If an update goes wrong later, you can return to the snapshot.</li>
+  <li><strong>Software Manager.</strong> Use it to install more programs from one list. Firefox, LibreOffice and the Thunderbird email program come with Mint.</li>
+  <li><strong>Copy your files back.</strong> Connect the backup drive and move your photos and documents to the Home folder. Check that the browser and printer work.</li>
+</ul>
+
+<h2>Problems people hit</h2>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>What you see</th><th>What to try</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>The PC still starts Windows</td><td>The boot menu key was missed. Restart and tap it again, or set the USB stick first in the boot order in the BIOS.</td></tr>
+    <tr><td>The USB is not in the boot menu</td><td>Turn off Secure Boot and Legacy or CSM mode, turn on UEFI, save, and try again.</td></tr>
+    <tr><td>Black screen or stuck logo</td><td>Start the USB again and pick <strong>Compatibility mode</strong> in the start menu. The Xfce edition also suits older graphics chips better.</td></tr>
+    <tr><td>Wi-Fi does not work</td><td>Open Driver Manager first. If there is no driver, a USB Wi-Fi adapter that lists Linux support costs $10 to $20.</td></tr>
+    <tr><td>A Windows program will not open</td><td>Check for a Linux version or a free web version. LibreOffice opens most Office files. Wine runs some Windows programs, but not all.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Keep Windows too</h2>
+<p>If you want both systems on one PC, choose <strong>Install Linux Mint alongside Windows</strong> on the install type screen. The installer makes room on the drive for both and shows a menu at each start. Turn off Fast Startup in Windows first, or Windows can lock the drive during the install. If the PC has BitLocker encryption, save the recovery key before you start. A backup is still required, because the installer changes the drive map.</p>
+
+<h2>Is Linux Mint worth it?</h2>
+<p>Mint costs nothing and gives an old PC years of useful life. The trade-off is that some Windows-only programs and games will not run. Try the USB stick first and test the things you need. Keep your backup drive for a week or two after the install. If Mint is not right for you, you can go back to Windows with a Windows installer USB.</p>
+          </div>
+
+          <aside class="sidebar" aria-label="Sidebar">
+            <!-- ========================================================
+                 AD SLOT 2 of 2 — display ad IN THE SIDEBAR.
+                 On phones the sidebar moves below the article, so this
+                 slot stays out of the reader's way. Paste ad code inside
+                 the .ad-slot div below. Nothing is loaded today.
+                 ======================================================== -->
+            <div class="ad-slot ad-slot--sidebar" aria-label="Advertisement"></div>
+
+            <section class="sidebar__box">
+              <h2 class="sidebar__title">Keep reading</h2>
+              <ul class="sidebar__list">
+          <li><a href="/budgetpcbuilds/posts/how-to-spot-a-fake-ssd-or-usb-flash-drive/">How to spot a fake SSD or USB flash drive</a><span class="sidebar__meta">January 1, 2027</span></li>
+          <li><a href="/budgetpcbuilds/posts/how-to-install-windows-11-clean-from-a-usb-drive/">How to install Windows 11 clean from a USB drive</a><span class="sidebar__meta">December 30, 2026</span></li>
+          <li><a href="/budgetpcbuilds/posts/what-to-do-with-old-pc-parts-after-an-upgrade/">What to do with your old PC parts after an upgrade</a><span class="sidebar__meta">December 29, 2026</span></li>
+              </ul>
+            </section>
+
+            <section class="sidebar__box sidebar__box--quiet">
+              <h2 class="sidebar__title">About prices</h2>
+              <p class="sidebar__note">Every price on this site is a rough range for used parts in the United States. Prices move. Check current listings before you buy.</p>
+            </section>
+          </aside>
+        </div>
+
+        <div class="wrap">
+          <nav class="post__back" aria-label="Back to posts">
+            <a class="button button--ghost" href="/budgetpcbuilds/#posts">All guides</a>
+          </nav>
+        </div>
+      </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__brand">
+        <p class="site-footer__name">Budget PC Builds</p>
+        <p class="site-footer__line">Cheap PCs, smart upgrades, no hype. Prices are rough ranges, not live quotes.</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <a href="/budgetpcbuilds/">Home</a>
+        <a href="/budgetpcbuilds/about/">About</a>
+        <a href="/budgetpcbuilds/contact/">Contact</a>
+        <a href="/budgetpcbuilds/privacy/">Privacy</a>
+      </nav>
+    </div>
+    <div class="wrap site-footer__legal">
+      <p>&copy; 2027 Budget PC Builds. Written by hand. No tracking, no cookies.</p>
+    </div>
+  </footer>
+</body>
+</html>
