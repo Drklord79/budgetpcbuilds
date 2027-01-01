@@ -1,0 +1,80 @@
+---
+title: How to spot a fake SSD or USB flash drive
+summary: The warning signs of a fake-capacity drive, the fair price to expect, and the free test that proves a new SSD or USB stick holds what its label says.
+date: 2027-01-01
+category: Budget advice
+---
+
+<p>A cheap SSD or USB stick can look like a bargain and still be a trap. Some drives show a big capacity on the label but hold a small amount of real memory. Windows shows the full size, and the first copies seem fine. Then the drive quietly writes new files over your older ones.</p>
+
+<p>This guide is for anyone about to buy a drive on a small budget. It shows the warning signs, the fair price for a real drive, and the free test that proves the capacity. You need a working PC and a few hours of waiting. Prices are rough US ranges, not live quotes.</p>
+
+<!-- PHOTO PLACEHOLDER
+     Real photograph needed: a laptop on a desk running the H2testw capacity test, with a
+     small no-name portable SSD and a USB flash drive connected beside it.
+     Save as: /assets/img/fake-ssd-test.jpg (about 1600px wide, under 200 KB)
+     Alt text: "A laptop that shows a drive capacity test, with a small no-name SSD and a USB flash drive connected to it."
+     Replace the figure below with that image.
+-->
+<figure class="photo-placeholder">
+  <div class="photo-placeholder__frame" role="img" aria-label="Photo placeholder: a laptop showing a drive capacity test, with a no-name SSD and a USB flash drive beside it.">Photo placeholder<br>The capacity test on screen.</div>
+  <figcaption><strong>Photo to add:</strong> the drive test running on a laptop, with the cheap drive beside it.</figcaption>
+</figure>
+
+<h2>What a fake drive is</h2>
+<p>A flash drive has a controller chip and memory chips. On a fake drive, the controller is programmed to report more space than the memory can hold. Cheap sticks are the usual target, because it is easy to make one say "2 TB".</p>
+<p>The trick hides well. The drive formats, the size shows in File Explorer, and copying starts fine. When the files pass the real limit, the drive writes over the old ones or stores broken data. You find out weeks later, when a backup, photo or game file will not open. Cheap USB sticks and memory cards get the same treatment.</p>
+
+<h2>What a real drive costs</h2>
+<p>Memory chips have a floor price. If a listing is far under these numbers, walk away.</p>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>Drive</th><th>Rough real price</th><th>Fake red flag</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>64 GB USB 3.0 stick</td><td>$10–$12</td><td>A "512 GB" stick for $15</td></tr>
+    <tr><td>128 GB USB 3.0 stick</td><td>About $14</td><td>A "2 TB" stick for $20</td></tr>
+    <tr><td>500 GB 2.5-inch SATA SSD</td><td>$30–$40</td><td>A no-name "1 TB" drive for $18</td></tr>
+    <tr><td>1 TB NVMe SSD</td><td>$45–$60</td><td>A "4 TB" drive for $50</td></tr>
+    <tr><td>2 TB portable SSD</td><td>Well over $100</td><td>$25 in a thin metal case</td></tr>
+  </tbody>
+</table>
+</div>
+<p>These match the prices in the <a href="/posts/five-cheap-upgrades-that-actually-help/">cheap upgrades guide</a>. A good USB stick for a Windows installer costs $5 to $8 for 8 GB, which is the real price for that size.</p>
+
+<h2>Warning signs before you buy</h2>
+<ul>
+  <li><strong>A price that is too low.</strong> This is the main sign. Real 1 TB drives cost about the same from every honest seller.</li>
+  <li><strong>No known brand.</strong> Names you can check include Crucial, Samsung, WD, Kingston, SanDisk and Seagate. A label with no brand, or a name you cannot find on any other site, is a risk.</li>
+  <li><strong>No support page.</strong> If the maker has no website for the model and no warranty, you have no one to call when the drive fails.</li>
+  <li><strong>A "2 TB" USB stick for pocket change.</strong> Real 2 TB USB sticks are rare and cost many times the price of a real 128 GB stick.</li>
+  <li><strong>Odd label or shell.</strong> Spelling errors, a label that peels, or a 2.5-inch SSD case that rattles or has a memory card slot. Some fakes are a memory card glued inside a plastic shell.</li>
+  <li><strong>A used drive with no health screen.</strong> Ask the seller for a CrystalDiskInfo photo that says Good, and check that the power-on hours fit the age. A used drive also has unknown wear, and the saving is small.</li>
+</ul>
+
+<h2>Test it the day it arrives</h2>
+<p>Do this before you trust the drive with any file. Copy anything on the drive off first, because the test writes and removes files.</p>
+<ol>
+  <li><strong>Connect the drive.</strong> A new SSD goes in the PC, or in a USB enclosure at $10 to $20. Do not test the drive that holds your only copy of Windows.</li>
+  <li><strong>Find the drive letter.</strong> Open File Explorer, then This PC, and note the letter, such as D: or E:.</li>
+  <li><strong>Run H2testw on Windows.</strong> Search for H2testw and get the free tool from its own site. Open it, pick the drive letter, and click Write and Verify. The tool fills the drive with files, then reads them back.</li>
+  <li><strong>Wait.</strong> A 64 GB stick takes under an hour. A 1 TB drive can take a few hours on a slower drive. Do not use the PC for much else during the test.</li>
+  <li><strong>Read the report.</strong> A real drive finishes with no errors and a steady speed. Errors, a warning that the media is defective, or a real capacity well under the label means the drive is a fake.</li>
+</ol>
+<p>On a Mac or a Linux PC, the free tool f3 does the same job. Run f3write, then f3read, and read the report.</p>
+<p>Check a used drive with CrystalDiskInfo too. It is free and shows the health and the power-on hours. If it does not say Good, do not buy it.</p>
+
+<h2>What to do if the drive is fake</h2>
+<p>Stop using it at once and do not store anything on it. Take a photo of the test report, then open a return with the store or marketplace and ask for your money back. The test report is your proof. Pay by card or through the marketplace so you can dispute the charge. A seller who asks for a bank transfer or a gift card leaves you with no way back.</p>
+
+<h2>Where to buy a real drive</h2>
+<ul>
+  <li><strong>Buy new when you can.</strong> Use a store you know, or the maker's own site. On a marketplace, check that the seller is the store itself, not an unknown third party.</li>
+  <li><strong>Buy a model that has a name.</strong> The <a href="/posts/move-windows-to-a-new-ssd/">SSD move guide</a> lists known models at fair prices.</li>
+  <li><strong>Test before you move Windows.</strong> If you plan to clone or install Windows on the drive, run the test first. A clone to a fake drive fails late, after an hour of copying.</li>
+  <li><strong>Keep a backup.</strong> A real drive fails too. Copy the files you cannot lose to a second drive or a cloud folder. The <a href="/posts/how-to-back-up-your-files-before-a-repair-or-upgrade/">backup guide</a> shows how to prove the copy is good.</li>
+</ul>
+
+<h2>The bottom line</h2>
+<p>A fake drive saves $10 and can cost every photo on your PC. Check the price, look at the brand, and test the drive on the day it comes. A real 500 GB SSD at $30 to $40 or a real 1 TB NVMe drive at $45 to $60 is the cheaper choice in the end.</p>
